@@ -1,0 +1,45 @@
+{
+  "/etc/issue.net": "Ubuntu 26.04.1 LTS",
+  "antiFeatures": {},
+  "apksigner": "/usr/local/lib/android/sdk/build-tools/37.0.0/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/opt/hostedtoolcache/Python/3.12.16/x64/bin/fdroid update",
+    "--pretty"
+  ],
+  "disabled": [],
+  "endTimestamp": 1797010483320,
+  "failedBuilds": {},
+  "fdroiddata": {
+    "commitId": "8ab1f01bd003b8aa864005469f6232930d0ce754",
+    "isDirty": true,
+    "modifiedFiles": [
+      "repo/home-maiden-v1.28.0.apk"
+    ],
+    "untrackedFiles": [
+      "repo/home-maiden-v1.31.0.apk"
+    ]
+  },
+  "jarsigner": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/jarsigner",
+  "keytool": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/keytool",
+  "needsUpdate": [
+    "com.br.homemaiden.app"
+  ],
+  "noPackages": [
+    "com.br.homemaiden.app"
+  ],
+  "noUpdateCheck": [
+    "com.br.homemaiden.app"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1797010477034,
+    "index.make repo": 1797010479255,
+    "prepare_apps repo": 1797010479254,
+    "process_apks": 1797010477034,
+    "read_added_date_from_all_apks": 1797010479254,
+    "remove_apks": 1797010479253,
+    "scan_repo_files": 1797010479253
+  },
+  "startTimestamp": 1797010476000,
+  "subcommand": "update"
+}
